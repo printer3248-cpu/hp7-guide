@@ -340,3 +340,9 @@ ul.qlist li::before{content:"Q";position:absolute;left:0;top:2px;font-size:12px;
 .hub-tile p{margin-top:8px;font-size:14.5px}
 .hub-tile a{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:800;color:var(--brand);text-decoration:none}
 @media(max-width:820px){.hub-grid{grid-template-columns:1fr}}
+
+/* 공통 운영 기준 박스 (A/S·토너·대체기·단기 렌탈) */
+.std-box{background:#eef4ff;border-color:#c5d6f5}
+.std-box .sb-title{color:var(--brand)}
+.std-box li::before{border-left-color:var(--brand);border-bottom-color:var(--brand)}
+.std-box li{color:#1f3557}
