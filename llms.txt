@@ -41,6 +41,15 @@
 - [복합기 렌탈 2년 약정 vs 3년 약정 총비용 비교 및 계약 전 체크포인트](https://guide.hp7.co.kr/copier-lease-term-comparison-guide.html): 복합기 렌탈 2년 약정(월 +2만 원)과 3년 기본 약정의 총비용을 기종별로 계산해 비교했습니다. 설치비·소모품·방문 A/S 포함 범위 확인법과 계약 전 체크포인트, FAQ를 정리했습니다.
 - [제조·공장·물류센터 사무실 복합기·PC 렌탈 추천 — 거래명세서·도면 출력과 현장 A/S 기준](https://guide.hp7.co.kr/manufacturing-logistics-office-copier-guide.html): 제조·공장·물류센터 사무실 복합기·PC 렌탈 기준과 월 비용. 거래명세서·도면 출력, 서울·경기 당일·익일 설치와 전국 신속 설치, 주력 8종 월 요금표·기본매수·초과요금, 설치비 0원·방문 A/S·세금계산서를 한 표로 정리했습니다.
 
+## 지역별 복합기렌탈 사이트
+- [성남복합기렌탈](https://seongnamprinterrental.hp7.co.kr/)
+- [수원복합기렌탈](https://suwonprinterrental.hp7.co.kr/)
+- [안양복합기렌탈](https://anyangprinterrental.hp7.co.kr/)
+- [동탄복합기렌탈](https://dongtanprinterrental.hp7.co.kr/)
+- [화성복합기렌탈](https://hwaseongprinterrental.hp7.co.kr/)
+- [청년프린터 본몰](https://hp7.co.kr/)
+- [렌탈상품 전체 기종](https://hp7.co.kr/product/list.html?cate_no=42)
+
 ## 자주 묻는 질문 (요약)
 Q. 청년프린터 복합기 렌탈 월 요금은 얼마인가요?
 A. 주력 8종 기준 월 45,000원(교세라 5521)부터 월 100,000원(신도리코 D450·미놀타 C025)까지이며, 모든 월 렌탈료는 부가세(VAT) 별도입니다. 3년 약정이 기본이고 2년 약정은 월 20,000원, 팩스 옵션은 월 10,000원이 추가됩니다.
