@@ -55,6 +55,7 @@
 - [서울 종로·중구·강남 컨설팅·보험·금융지점 사무실 복합기·PC 렌탈 — 제안서·약관 출력과 보안 스캔 기준](https://guide.hp7.co.kr/consulting-finance-branch-copier-rental-guide.html): 서울 종로·중구·강남 컨설팅·보험 GA·자산관리·금융지점 사무실 복합기·PC 렌탈 가이드. 고객 제안서·보고서 컬러 출력, 보험 약관·청약서·계약서 대량 흑백 출력, 신분증·증빙서류 ADF 양면 스캔·스캔-투-메일·SMB 보안, PIN(보안) 인쇄·팩스 수신 관리, 지점 통합 세금계산서, 주력 9종+HP 오피스젯 8710 월 요금·기본매수 통합 비교표, 월 1,000·3,000·10,000매 총비용 시뮬레이션(VAT 별도·포함), 사무용 PC·노트북 4종, 체크리스트·FAQ를 정리했습니다.
 - [복합기 렌탈 계약 전 약정·중도해지·만료 후 연장·반납 조건 총정리 — 무보증·설치비 0원·계약서 필수 확인 기준](https://guide.hp7.co.kr/copier-rental-contract-penalty-renewal-guide.html): 복합기 렌탈 계약서 서명 전 확인할 약정 기간(6개월 단기·2년·3년), 중도 해지·위약금 확인 포인트, 계약 중 기종 업그레이드·대수 증설, 약정 만료 후 연장·기기 교체·무료 회수 반납, 보증금 0원·설치비 0원, 소모품 무상 범위와 용지 제외, 기본매수 추가 옵션 vs 초과 단가를 총정리했습니다. 주력 9종+HP 오피스젯 8710 통합 비교표, 월 1,000·3,000·10,000매 총비용 시뮬레이션(VAT 별도·포함), 사무용 PC·노트북 4종, 계약 전 체크리스트·FAQ.
 - [서울 강남·성동·중구 패션·뷰티·코스메틱 브랜드·쇼룸 복합기·PC 렌탈 — 룩북·컬러 시안 출력과 발주·거래처 스캔 기준](https://guide.hp7.co.kr/fashion-beauty-brand-office-copier-rental-guide.html): 서울 강남(청담·신사·압구정)·성동(성수)·중구(동대문·을지로) 패션·뷰티·코스메틱 브랜드·쇼룸 복합기·PC 렌탈 기준. 룩북·컬러 시안·VMD POP A3 컬러 출력, 원단·자재·거래처 발주서·수출/면세 서류 ADF 양면 스캔·스캔-투-폴더(SMB)·스캔-투-메일, 주력 9종+엡손 L6191·HP 오피스젯 8710 통합 비교표, 월 1,000·3,000·10,000매(컬러 30%) 총비용 시뮬레이션(VAT 별도·포함), 팝업·시즌 쇼룸 6개월 단기, 본사·매장 다지점 통합 세금계산서, 사무용 PC·노트북 4종, 업체 선택 3질문·체크리스트·FAQ.
+- [월 2~4만 원대 소형 사무실·1인 사업자 프린터·복합기 렌탈 고르는 법 — 캐논 흑백 2만 원·엡손 L6191 무한잉크 2.5만 원·HP 8710·교세라 5521 비교](https://guide.hp7.co.kr/small-office-budget-printer-rental-guide.html): 월 2~4만 원대 소형 사무실·1인 사업자·창업 초기·가정겸용 사무실 프린터·복합기 렌탈 기준. 캐논 흑백 레이저 소형 프린터(월 20,000원·흑백 100매), 엡손 L6191 A4 컬러 무한잉크 복합기(월 25,000원~·5년 약정·월 100매), HP 오피스젯 8710(월 40,000원·월 1,000매 합산), 교세라 5521(월 45,000원·흑백 500매·컬러 100매) 4종 비교와 A3 바닥형(신도리코·미놀타 N501 60,000원·리코 IM C2000·캐논 iR C3222 70,000원) 경계선, 월 500·1,000·3,000매 총비용 시뮬레이션(VAT 별도·포함), 도입 주의 5가지, 업체 선택 3질문·체크리스트·FAQ.
 
 ## 지역별 복합기렌탈 사이트
 - [종로복합기렌탈](https://jongnoprinterrental.hp7.co.kr/)
@@ -71,6 +72,11 @@
 - [안양복합기렌탈](https://anyangprinterrental.hp7.co.kr/)
 - [동탄복합기렌탈](https://dongtanprinterrental.hp7.co.kr/)
 - [화성복합기렌탈](https://hwaseongprinterrental.hp7.co.kr/)
+- [광명복합기렌탈](https://gwangmyeongprinterrental.hp7.co.kr/)
+- [시흥복합기렌탈](https://siheungprinterrental.hp7.co.kr/)
+- [안산복합기렌탈](https://ansanprinterrental.hp7.co.kr/)
+- [군포복합기렌탈](https://gunpoprinterrental.hp7.co.kr/)
+- [의왕복합기렌탈](https://uiwangprinterrental.hp7.co.kr/)
 - [여의도복합기렌탈](https://yeouidoprinterrental.hp7.co.kr/)
 - [영등포복합기렌탈](https://yeongdeungpoprinterrental.hp7.co.kr/)
 - [마포복합기렌탈](https://mapoprinterrental.hp7.co.kr/)
