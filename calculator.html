@@ -500,6 +500,11 @@ input{font-family:inherit}
 .res-cta{display:grid;grid-template-columns:1fr;gap:8px;margin-top:16px}
 .res-cta .btn{width:100%;padding:13px 16px;font-size:14.5px}
 .res-cta .btn-tel{background:rgba(255,255,255,.06);border-color:rgba(148,163,184,.32);color:#F1F5F9}
+.res-cta .btn-hp7{background:rgba(20,184,166,.16);border-color:rgba(45,212,191,.5);color:#CCFBF1}
+.res-cta .btn-hp7:hover{border-color:#5EEAD4;color:#fff}
+.mname a,.rc-name a{color:inherit;text-decoration:none}
+.mname a:hover,.rc-name a:hover{color:#0F766E;text-decoration:underline}
+a.gcard{text-decoration:none;color:inherit}
 .res-cta .btn-tel:hover{border-color:var(--teal-400);color:#fff}
 .res-note{margin-top:10px;font-size:11px;line-height:1.55;color:#7C8BA1}
 @media(max-width:1080px){
@@ -924,6 +929,7 @@ table.rate td.mname{color:var(--ink);font-weight:800}
           <div class="res-cta">
             <a class="btn btn-amber" href="https://pf.kakao.com/_xkpHxnxb/chat" target="_blank" rel="noopener" data-res-quote><svg class="ic"><use href="#ic-kakao"/></svg>이 조건으로 카카오톡 견적</a>
             <a class="btn btn-tel" href="tel:0312217773" data-res-quote><svg class="ic"><use href="#ic-phone"/></svg>전화 상담 031-221-7773</a>
+            <a class="btn btn-hp7" id="resLink" href="https://hp7.co.kr/product/list.html?cate_no=42" target="_blank" rel="noopener">hp7.co.kr에서 이 기종 보기 →</a>
           </div>
           <p class="res-note">모든 요금은 VAT 별도 · 3년 약정·기본 매수 기준(엡손 L6191 5년) · 팩스 옵션은 대형 A3 레이저만 +10,000원(잉크젯 무료) · 보증금 0원 · 설치·출장·회수비 0원</p>
         </article>
@@ -1068,6 +1074,13 @@ table.rate td.mname{color:var(--ink);font-weight:800}
     t1600:   { key: "t1600",   short: "HP T1600",       brand: "HP",      kind: "plotter", fax: "na",    name: "HP 디자인젯 T1600 A0 도면플로터",         price: 140000, img: "assets/products/p2240.jpg" + IMG_V, specs: ["기본 매수 없음", "3년 약정", "정품 잉크·용지 별도"] }
   };
   var MODEL_ORDER = ["l6191", "hp9010", "hp8710", "gx7192", "hp7720", "hp7740", "mono", "kyo5526", "d321", "c2000", "c3226", "d450", "t250", "t850", "z6ps", "t1600"];
+  // hp7.co.kr 렌탈상품 product_no 매핑 (2026-12-30 등록 기준)
+  var HP7_NO = { l6191: 971, hp9010: 974, hp8710: 777, gx7192: 975, hp7720: 778, hp7740: 779, mono: 966, kyo5526: 976, d321: 977, c2000: 851, c3226: 857, d450: 855, t250: 978, t850: 979, z6ps: 980, t1600: 981 };
+  function hp7Url(k) { return "https://hp7.co.kr/product/detail.html?product_no=" + HP7_NO[k]; }
+  function keyOfName(nm) {
+    for (var i = 0; i < MODEL_ORDER.length; i++) { var k = MODEL_ORDER[i]; if (P[k].name.indexOf(nm) === 0) return k; }
+    return null;
+  }
 
   // 추가 매수 요금 (월 컬러 출력량 기준) — inc = 기본 포함 컬러 매수, unit = 과금 단위 매수, fee = 단위당 추가 요금
   //  · 잉크젯: 기본 매수 초과 시 1,000매 단위 올림(Math.ceil) +10,000원
@@ -1315,6 +1328,8 @@ table.rate td.mname{color:var(--ink);font-weight:800}
     elLinks.forEach(function (a) {
       a.setAttribute("data-model", pr.name);
     });
+    var resLinkEl = d.getElementById("resLink");
+    if (resLinkEl) { resLinkEl.href = hp7Url(mainKey); resLinkEl.setAttribute("data-model-no", String(HP7_NO[mainKey])); }
 
     if (mbName) mbName.textContent = pr.short;
     if (mbSub) mbSub.textContent = forText;
@@ -1425,12 +1440,12 @@ table.rate td.mname{color:var(--ink);font-weight:800}
     t.innerHTML = '<table class="rate"><thead><tr><th scope="col">구분</th><th scope="col">기종</th><th scope="col">월 렌탈료 (VAT 별도)</th><th scope="col">기본 포함 매수 (월 컬러)</th><th scope="col">추가 매수 요금</th><th scope="col">팩스</th><th scope="col">약정</th></tr></thead><tbody>' +
       RATE_GROUPS.map(function (g) {
         return '<tr class="grp"><td colspan="7">' + g.title + '</td></tr>' + g.rows.map(function (r) {
-          return '<tr><td class="p">' + r.sub + '</td><td class="mname">' + r.name + '</td><td class="price">' + r.price + '</td><td>' + r.basic + '</td><td>' + r.over + '</td><td>' + r.fax + '</td><td>' + r.contract + '</td></tr>';
+          var rk = keyOfName(r.name); return '<tr><td class="p">' + r.sub + '</td><td class="mname">' + (rk ? '<a href="' + hp7Url(rk) + '" target="_blank" rel="noopener">' + r.name + '</a>' : r.name) + '</td><td class="price">' + r.price + '</td><td>' + r.basic + '</td><td>' + r.over + '</td><td>' + r.fax + '</td><td>' + r.contract + '</td></tr>';
         }).join('');
       }).join('') + '</tbody></table>';
     c.innerHTML = RATE_GROUPS.map(function (g) {
       return '<div class="rc-title">' + g.title + '</div>' + g.rows.map(function (r) {
-        return '<div class="rc-card"><div class="rc-top"><span class="rc-name">' + r.name + '</span><span class="rc-price">' + r.price + '</span></div><div class="rc-sub">' + r.sub + '</div><div class="rc-line"><span>기본 포함 ' + r.basic + '</span><span>추가 매수 ' + r.over + '</span><span>팩스 ' + r.fax + '</span><span>약정 ' + r.contract + '</span></div></div>';
+        var rk2 = keyOfName(r.name); return '<div class="rc-card"><div class="rc-top"><span class="rc-name">' + (rk2 ? '<a href="' + hp7Url(rk2) + '" target="_blank" rel="noopener">' + r.name + '</a>' : r.name) + '</span><span class="rc-price">' + r.price + '</span></div><div class="rc-sub">' + r.sub + '</div><div class="rc-line"><span>기본 포함 ' + r.basic + '</span><span>추가 매수 ' + r.over + '</span><span>팩스 ' + r.fax + '</span><span>약정 ' + r.contract + '</span></div></div>';
       }).join('');
     }).join('');
   }
@@ -1441,29 +1456,29 @@ table.rate td.mname{color:var(--ink);font-weight:800}
     if (!g) return;
     g.innerHTML = MODEL_ORDER.map(function (k) {
       var m = P[k];
-      return '<article class="gcard" data-model="' + k + '">' +
+      return '<a class="gcard" data-model="' + k + '" href="' + hp7Url(k) + '" target="_blank" rel="noopener">' +
         '<div class="gmedia"><span class="gchip k-' + m.kind + '">' + KIND_LABEL[m.kind] + '</span><img src="' + m.img + '" alt="' + m.name + '" width="240" height="180"></div>' +
         '<div class="gbody"><span class="gbrand">' + m.brand + '</span><h4>' + m.name + '</h4>' +
         '<ul class="gspecs">' + m.specs.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul>' +
-        '<div class="gprice"><b>' + fmt(m.price) + '</b><span>원 / 월 · VAT 별도</span></div></div></article>';
+        '<div class="gprice"><b>' + fmt(m.price) + '</b><span>원 / 월 · VAT 별도</span></div></div></a>';
     }).join('');
   }
 
   var PC_LIST = [
-    { name: "사무용 데스크탑 PC 가성비", brand: "PC", chip: "데스크탑", spec: "i5 · 8~16GB · SSD 256GB", y2: 34000, y3: 29000, img: "assets/products/p2241.jpg" + IMG_V },
-    { name: "고성능 데스크탑 PC 고급", brand: "PC", chip: "데스크탑", spec: "울트라5·i7 · 16~32GB · SSD 512GB", y2: 54000, y3: 49000, img: "assets/products/p2242.jpg" + IMG_V },
-    { name: "비즈니스 노트북 15인치 가성비", brand: "NOTEBOOK", chip: "노트북", spec: "i5 · 8~16GB · SSD 256~512GB", y2: 40000, y3: 35000, img: "assets/products/p2243.jpg" + IMG_V },
-    { name: "초경량 프리미엄 노트북 고급", brand: "NOTEBOOK", chip: "노트북", spec: "14~15인치 · 16GB · SSD 512GB", y2: 60000, y3: 55000, img: "assets/products/p2244.jpg" + IMG_V }
+    { name: "사무용 데스크탑 PC 가성비", brand: "PC", chip: "데스크탑", spec: "i5 · 8~16GB · SSD 256GB", y2: 34000, y3: 29000, img: "assets/products/p2241.jpg" + IMG_V, no: 967 },
+    { name: "고성능 데스크탑 PC 고급", brand: "PC", chip: "데스크탑", spec: "울트라5·i7 · 16~32GB · SSD 512GB", y2: 54000, y3: 49000, img: "assets/products/p2242.jpg" + IMG_V, no: 968 },
+    { name: "비즈니스 노트북 15인치 가성비", brand: "NOTEBOOK", chip: "노트북", spec: "i5 · 8~16GB · SSD 256~512GB", y2: 40000, y3: 35000, img: "assets/products/p2243.jpg" + IMG_V, no: 969 },
+    { name: "초경량 프리미엄 노트북 고급", brand: "NOTEBOOK", chip: "노트북", spec: "14~15인치 · 16GB · SSD 512GB", y2: 60000, y3: 55000, img: "assets/products/p2244.jpg" + IMG_V, no: 970 }
   ];
   function buildPcGallery() {
     var g = d.getElementById("pcGallery");
     if (!g) return;
     g.innerHTML = PC_LIST.map(function (p) {
-      return '<article class="gcard">' +
+      return '<a class="gcard" href="https://hp7.co.kr/product/detail.html?product_no=' + p.no + '" target="_blank" rel="noopener">' +
         '<div class="gmedia"><span class="gchip k-pc">' + p.chip + '</span><img src="' + p.img + '" alt="' + p.name + '" width="240" height="180"></div>' +
         '<div class="gbody"><span class="gbrand">' + p.brand + '</span><h4>' + p.name + '</h4>' +
         '<ul class="gspecs"><li>' + p.spec + '</li><li>최소 2년 약정 · 3년 약정 시 월 5,000원 할인</li></ul>' +
-        '<div class="gprice"><b>' + fmt(p.y2) + '</b><span>원 / 월~ · 2년 약정 · 3년 ' + fmt(p.y3) + '원</span></div></div></article>';
+        '<div class="gprice"><b>' + fmt(p.y2) + '</b><span>원 / 월~ · 2년 약정 · 3년 ' + fmt(p.y3) + '원</span></div></div></a>';
     }).join('');
   }
 
