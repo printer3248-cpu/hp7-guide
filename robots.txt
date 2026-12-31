@@ -41,3 +41,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://guide.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:f32ecbd62e327d6e0412b6731a2d6bd78bbc41f2f5e51cc15ab179e82a5132f0:4ifXcm0XH92IVHgVY28gPA==
